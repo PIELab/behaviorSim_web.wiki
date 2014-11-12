@@ -1,4 +1,6 @@
-Similar in goals/overall:
-* https://insightmaker.com/
-* http://equares.ctmech.ru/
+Generalized Modeling & Simulation:
+* https://insightmaker.com/ - generalized modeling/simulation web app 
+* http://equares.ctmech.ru/ - "online system for numerical analysis of equations"
+* http://www.phaser.com/ - "universal simulator for system dynamics"
+
 
