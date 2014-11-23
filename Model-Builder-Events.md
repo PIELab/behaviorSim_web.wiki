@@ -8,7 +8,12 @@ These are the jquery custom event types used by the model builder:
     * "**selectNodeChange_highestP**": exectues most firsterest
 * "graphChange": connectivity of the model has been altered
     * "**graphChange**": normal priority (ALWAYS trigger with this one)
+        * e.g. run simulations & make charts
+        * update texts
     * "**graphChange_highP**": these trigger before normal priority listeners
+        * e.g. check for multi-node strongly connected components (loops)
+    * "**graphChange_higherP**": these trigger before high listeners
+        * e.g. update underlying model object, draw graph
 * "**modelComplete**": all nodes have just been specified (should only fire once)
 
 ### planned ###
