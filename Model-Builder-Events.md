@@ -2,9 +2,13 @@ These are the jquery custom event types used by the model builder:
 ### implemented ###
 * "**selectNode**": a new node has been selected for focus.
 * "selectNodeChange": selected node has been altered
-    * "**selectNodeChange_lowP**": low priority (executed last)
-    * "**selectNodeChange**": highest priority (executed first) (use this to trigger!!!)
-* "**graphChange**": connectivity of the model has been altered
+    * "**selectNodeChange**": normal priority (ALWAYS use this to trigger!!!)
+    * "**selectNodeChange_highP**": listeners executed before normal priority listeners
+    * "**selectNodeChange_higherP**": executes more firster
+    * "**selectNodeChange_highestP**": exectues most firsterest
+* "graphChange": connectivity of the model has been altered
+    * "**graphChange**": normal priority (ALWAYS trigger with this one)
+    * "**graphChange_highP**": these trigger before normal priority listeners
 * "**modelComplete**": all nodes have just been specified (should only fire once)
 
 ### planned ###
