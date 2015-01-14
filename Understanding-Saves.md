@@ -1,0 +1,1 @@
+![How saves work](http://i.imgur.com/gbYMvne.png)
